@@ -4,7 +4,7 @@
 
 [![Maven Central](https://img.shields.io/maven-central/v/io.micronaut.errorprone/micronaut-errorprone-no-reflection.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22io.micronaut.errorprone%22%20AND%20a:%22micronaut-errorprone-no-reflection%22)
 [![Build Status](https://github.com/micronaut-projects/errorprone-no-reflection/workflows/Java%20CI/badge.svg)](https://github.com/micronaut-projects/errorprone-no-reflection/actions)
-[![Revved up by Develocity](https://img.shields.io/badge/Revved%20up%20by-Develocity-06A0CE?logo=Gradle&labelColor=02303A)](https://ge.micronaut.io/scans)
+[![Revved up by Develocity](https://img.shields.io/badge/Revved%20up%20by-Develocity-06A0CE?logo=Gradle&labelColor=02303A)](https://develocity.micronaut.io/scans)
 
 An [ErrorProne](https://errorprone.info) check, `NoReflection`, that reports reflection: a call, a method reference or a constructor that reaches for it, named by the category it belongs to - most of them a cache the virtual machine fills for a class or a member. A project can allow categories, calls, classes and packages, and choose whether a suppression is honoured.
 
